@@ -16,7 +16,7 @@
     "shaders",
     "motion"
   ],
-  "documentationUrl": "https://github.com/kieransimkin/DanceFlow.Unity",
+  "documentationUrl": "https://kieransimkin.co.uk/danceflow/danceflow-unity/",
   "dependencies": {
     "com.unity.modules.animation": "1.0.0",
     "com.unity.modules.audio": "1.0.0",
